@@ -100,3 +100,6 @@ Para repetir este informe en otro computador: abrir `TallerELSOC.Rproj`, ejecuta
 #| label: sesion
 sessionInfo()
 ```
+
+## 6. Repetido en otro computador
+este informe lo repitio Nicolás Campos en el Sistema Operativo Windows 10, en el sistema operativo de R version 4.6.1 .Los porcentajes obtenidos fueron los mismos, para ello se tuvo que clonar el repositorio del proyecto creado por Eric Sánchez. Para la corrección de algunos códigos y para la instalación de algunos paquetes, se utilizó asistencia de inteligencia artificial
